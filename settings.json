@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "Minegenesis",
   "bot-account": {
-    "username": "Slobot00",
-    "password": "",
+    "username": "Arthur",
+    "password": "greyliespatchme",
     "type": "offline"
   },
   "server": {
     "ip": "Arthurs.aternos.me",
-    "port": 27586,
+    "port": 42355,
     "version": "",
     "try-creative": false
   },
